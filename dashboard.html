@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সঞ্চয় - ড্যাশবোর্ড</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-piggy-bank"></i>
+                <h1>সঞ্চয়</h1>
+            </div>
+            <nav>
+                <a href="dashboard.html" class="active"><i class="fas fa-home"></i> ড্যাশবোর্ড</a>
+                <div class="theme-toggle-wrapper">
+                     <label for="theme-toggle" class="theme-toggle">
+                        <input type="checkbox" id="theme-toggle">
+                        <div class="slider"></div>
+                    </label>
+                </div>
+                <a href="#" class="btn-logout"><i class="fas fa-sign-out-alt"></i> লগআউট</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container dashboard-page">
+        <section class="welcome-section fade-in">
+            <h2>স্বাগতম, <span id="user-name">রহিম</span>!</h2>
+            <p>আপনার সঞ্চয়ের গ্রুপগুলো এক নজরে দেখুন</p>
+        </section>
+
+        <section class="group-grid" id="group-grid">
+            <!-- গ্রুপের কার্ডগুলো জাভাস্ক্রিপ্ট দিয়ে এখানে যোগ করা হবে -->
+        </section>
+        
+        <button class="btn-primary btn-fab" title="নতুন গ্রুপ তৈরি করুন"><i class="fas fa-plus"></i></button>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
